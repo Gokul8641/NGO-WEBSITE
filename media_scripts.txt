@@ -1,0 +1,11 @@
+# Media Narration Scripts
+
+## Audio File: intro.mp3 (10–15 Seconds)
+**Narration Script:**
+"Welcome to Helping Hands NGO. Together, we are building a world where every child gets an education, families are healthy, and communities thrive. Join us in making a difference today because kindness begins with you."
+
+---
+
+## Video File: ngo-video.mp4 (20–30 Seconds)
+**Narration Script:**
+"At Helping Hands NGO, our mission is simple but powerful. We bring classrooms to remote villages, providing free education to over five thousand children. Our mobile health camps reach the heart of urban slums, ensuring fundamental healthcare for families in need. And through our skill development programs, we empower youth to build sustainable livelihoods. Every step we take is a step towards a brighter future. Be the change you wish to see."

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helping Hands NGO - Change Lives</title>
+
+    <!-- CSS Link (Relative Path) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Helping Hands NGO</h1>
+            <p>Together We Can Change Lives</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="#about">About</a>
+            <a href="#programs">Programs</a>
+            <a href="#media">Media</a>
+            <a href="#donate">Donate</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <!-- BANNER -->
+        <section class="banner">
+            <img src="images/ngo.jpg" alt="NGO volunteers helping people in a rural area">
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                Helping Hands NGO is a non-profit organization dedicated to uplifting underprivileged communities.
+                Since 2015, we have been working tirelessly to bridge the gap in education, healthcare, and livelihood
+                opportunities.
+            </p>
+
+            <h3>Who We Are</h3>
+            <ul>
+                <li><strong>Founded:</strong> 2015</li>
+                <li><strong>Focus Areas:</strong> Rural & Slum Development</li>
+                <li><strong>Strength:</strong> 500+ Active Volunteers</li>
+            </ul>
+        </section>
+
+        <!-- PROGRAMS -->
+        <section id="programs">
+            <h2>Our Programs</h2>
+            <p>We focus on sustainable development through targeted initiatives.</p>
+
+            <table>
+                <caption>Impact Overview</caption>
+                <thead>
+                    <tr>
+                        <th>Program Name</th>
+                        <th>Target Area</th>
+                        <th>Beneficiaries</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Free Education Drive</td>
+                        <td>Remote Villages</td>
+                        <td>5000+ Children</td>
+                    </tr>
+                    <tr>
+                        <td>Mobile Health Camps</td>
+                        <td>Urban Slums</td>
+                        <td>2000+ Families</td>
+                    </tr>
+                    <tr>
+                        <td>Skill Development</td>
+                        <td>Community Centers</td>
+                        <td>1000+ Youth</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="image-container">
+                <img src="images/help.jpg" alt="Volunteers distributing food packets to children">
+            </div>
+        </section>
+
+        <!-- MEDIA (Audio & Video) -->
+        <section id="media">
+            <h2>Multimedia Gallery</h2>
+
+            <div class="media-grid">
+                <!-- AUDIO -->
+                <div class="media-item">
+                    <h3>Welcome Message</h3>
+                    <audio controls>
+                        <source src="media/intro.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+
+                <!-- VIDEO -->
+                <div class="media-item">
+                    <h3>Our Activities</h3>
+                    <video controls width="100%">
+                        <source src="media/ngo-video.mp4" type="video/mp4">
+                        Your browser does not support the video element.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <!-- DONATION FORM -->
+        <section id="donate">
+            <h2>Donate Now</h2>
+            <p>Your contribution can change a life today.</p>
+
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="amount">Donation Amount ($):</label>
+                    <input type="number" id="amount" name="amount" placeholder="50" min="1">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message (Optional):</label>
+                    <textarea id="message" name="message" rows="4"
+                        placeholder="Write a message of support..."></textarea>
+                </div>
+
+                <button type="submit">Donate Securely</button>
+            </form>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <div class="contact-details">
+                <p><strong>Email:</strong> <a href="mailto:helpinghands@gmail.com">helpinghands@gmail.com</a></p>
+                <p><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p>
+                <p><strong>Address:</strong> 123 Charity Lane, Kindness City, Earth.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Helping Hands NGO | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>
